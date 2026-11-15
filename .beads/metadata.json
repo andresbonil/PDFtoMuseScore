@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "embedded",
+  "dolt_database": "PDFtoMuseScore",
+  "project_id": "f4c4f445-02c7-4efb-8974-e8867104f4c5"
+}
