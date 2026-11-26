@@ -5,3 +5,22 @@
 .beads-credential-key
 .beads/proxieddb/
 *.gate.lock*
+
+# Build output and downloaded engines (the DMG is published as a GitHub release asset)
+build/
+dist/
+
+# Benchmark: environments, caches, downloaded data and generated dataset pages
+# (bench/harness/build_dataset.py regenerates bench/dataset/pieces/)
+bench/envs/
+bench/cache/
+bench/data/
+bench/.uv-cache/
+bench/.hf-cache/
+bench/dataset/pieces/
+bench/results/*-partial.*
+
+# macOS / Python clutter
+.DS_Store
+__pycache__/
+*.pyc

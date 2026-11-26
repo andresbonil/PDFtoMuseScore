@@ -1,0 +1,31 @@
+SHEET MUSIC TO MUSESCORE
+Turns a PDF of printed sheet music into a score you can edit in MuseScore.
+
+INSTALL (one time)
+  1. Drag "Sheet Music to MuseScore" onto the "Applications" folder in this window.
+  2. Open your Applications folder and double-click the app.
+  3. The first time, your Mac will say it can't check the app for malware.
+     Click "Done" (or "OK"), then open  System Settings > Privacy & Security,
+     scroll down, and click "Open Anyway" next to "Sheet Music to MuseScore".
+     Enter your Mac password if asked. You only have to do this once.
+
+USE
+  - Double-click the app and pick one or more PDFs,  OR
+  - Drag PDF files onto the app's icon.
+  Wait while it reads the music (usually under a minute per page).
+  The new score is saved in the same folder as your PDF.
+
+  If MuseScore is installed, you get a MuseScore file (.mscz).
+  If not, you get a MusicXML file (.mxl), which MuseScore opens directly.
+  MuseScore is free: https://musescore.org
+
+GOOD TO KNOW
+  - Works best with clean, printed sheet music. Handwritten or blurry
+    scans may not convert well.
+  - Automatic reading is never perfect - always check the notes.
+
+CREDITS
+  Music recognition by two free, open-source programs, both under the
+  GNU AGPL v3 license, with source code available at these addresses:
+    homr       https://github.com/liebharc/homr
+    Audiveris  https://github.com/Audiveris/audiveris

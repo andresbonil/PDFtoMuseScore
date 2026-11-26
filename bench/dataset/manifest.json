@@ -1,0 +1,459 @@
+[
+ {
+  "id": "oneill_tune__clean",
+  "piece": "oneill_tune",
+  "variant": "clean",
+  "input": "clean.pdf",
+  "degraded": false,
+  "degradation": null,
+  "kind": "solo single staff (fiddle tune, treble clef)",
+  "title": "O'Neill's Music of Ireland (1903/1850 coll.) No.3 'The Little Heathy Hill'",
+  "source": "music21 corpus: oneills1850/0001-0050.abc #3 (complete)",
+  "licence": "music21 bundled corpus (music21 is BSD-3; corpus/license.txt: encodings distributed with the encoders' permission, some restricted to non-commercial use). Composition is public domain. Traditional tune; O'Neill collection 1903.",
+  "gt": "gt.musicxml",
+  "real_scan": false,
+  "input_sha": "9ecb64fad5a9940f",
+  "gt_sha": "eb6a9396120032f5"
+ },
+ {
+  "id": "oneill_tune__scan",
+  "piece": "oneill_tune",
+  "variant": "scan",
+  "input": "scan.jpg",
+  "degraded": true,
+  "degradation": {
+   "paper_bgr": [
+    0.802,
+    0.888,
+    0.928
+   ],
+   "rotation_deg": 1.268,
+   "shadow_depth": 0.3,
+   "blur_sigma_px300": 1.585,
+   "scale": 0.57,
+   "jpeg_quality": 66,
+   "seed": 1000,
+   "out_size": [
+    1679,
+    2106
+   ],
+   "strength": 1.0
+  },
+  "kind": "solo single staff (fiddle tune, treble clef)",
+  "title": "O'Neill's Music of Ireland (1903/1850 coll.) No.3 'The Little Heathy Hill'",
+  "source": "music21 corpus: oneills1850/0001-0050.abc #3 (complete)",
+  "licence": "music21 bundled corpus (music21 is BSD-3; corpus/license.txt: encodings distributed with the encoders' permission, some restricted to non-commercial use). Composition is public domain. Traditional tune; O'Neill collection 1903.",
+  "gt": "gt.musicxml",
+  "real_scan": false,
+  "input_sha": "175b920c5c07a36e",
+  "gt_sha": "eb6a9396120032f5"
+ },
+ {
+  "id": "oneill_tune__scanheavy",
+  "piece": "oneill_tune",
+  "variant": "scanheavy",
+  "input": "scanheavy.jpg",
+  "degraded": true,
+  "degradation": {
+   "paper_bgr": [
+    0.806,
+    0.893,
+    0.892
+   ],
+   "rotation_deg": -0.629,
+   "shadow_depth": 0.42,
+   "blur_sigma_px300": 1.814,
+   "scale": 0.538,
+   "jpeg_quality": 55,
+   "seed": 2000,
+   "out_size": [
+    1583,
+    1986
+   ],
+   "strength": 1.4
+  },
+  "kind": "solo single staff (fiddle tune, treble clef)",
+  "title": "O'Neill's Music of Ireland (1903/1850 coll.) No.3 'The Little Heathy Hill'",
+  "source": "music21 corpus: oneills1850/0001-0050.abc #3 (complete)",
+  "licence": "music21 bundled corpus (music21 is BSD-3; corpus/license.txt: encodings distributed with the encoders' permission, some restricted to non-commercial use). Composition is public domain. Traditional tune; O'Neill collection 1903.",
+  "gt": "gt.musicxml",
+  "real_scan": false,
+  "input_sha": "63dfc9a95f302409",
+  "gt_sha": "eb6a9396120032f5"
+ },
+ {
+  "id": "mozart_k545__clean",
+  "piece": "mozart_k545",
+  "variant": "clean",
+  "input": "clean.pdf",
+  "degraded": false,
+  "degradation": null,
+  "kind": "piano grand staff",
+  "title": "Mozart K.545 mvt 1, mm.1-8",
+  "source": "music21 corpus: mozart/k545 mm.1-8",
+  "licence": "music21 bundled corpus (music21 is BSD-3; corpus/license.txt: encodings distributed with the encoders' permission, some restricted to non-commercial use). Composition is public domain. Mozart (d.1791).",
+  "gt": "gt.musicxml",
+  "real_scan": false,
+  "input_sha": "a892e986439eb74f",
+  "gt_sha": "dc53bc8f91ca3a3a"
+ },
+ {
+  "id": "mozart_k545__scan",
+  "piece": "mozart_k545",
+  "variant": "scan",
+  "input": "scan.jpg",
+  "degraded": true,
+  "degradation": {
+   "paper_bgr": [
+    0.809,
+    0.841,
+    0.905
+   ],
+   "rotation_deg": -2.007,
+   "shadow_depth": 0.3,
+   "blur_sigma_px300": 1.16,
+   "scale": 0.674,
+   "jpeg_quality": 63,
+   "seed": 1001,
+   "out_size": [
+    1986,
+    2492
+   ],
+   "strength": 1.0
+  },
+  "kind": "piano grand staff",
+  "title": "Mozart K.545 mvt 1, mm.1-8",
+  "source": "music21 corpus: mozart/k545 mm.1-8",
+  "licence": "music21 bundled corpus (music21 is BSD-3; corpus/license.txt: encodings distributed with the encoders' permission, some restricted to non-commercial use). Composition is public domain. Mozart (d.1791).",
+  "gt": "gt.musicxml",
+  "real_scan": false,
+  "input_sha": "e169337850facea6",
+  "gt_sha": "dc53bc8f91ca3a3a"
+ },
+ {
+  "id": "clara_trio__clean",
+  "piece": "clara_trio",
+  "variant": "clean",
+  "input": "clean.pdf",
+  "degraded": false,
+  "degradation": null,
+  "kind": "ensemble: violin + cello over piano (4 staves)",
+  "title": "Clara Schumann Piano Trio Op.17, mm.9-15",
+  "source": "music21 corpus: schumann_clara/opus17 mm.9-15",
+  "licence": "music21 bundled corpus (music21 is BSD-3; corpus/license.txt: encodings distributed with the encoders' permission, some restricted to non-commercial use). Composition is public domain. Clara Schumann (d.1896).",
+  "gt": "gt.musicxml",
+  "real_scan": false,
+  "input_sha": "9875b3f83ebe0a54",
+  "gt_sha": "3f883ab494880c8e"
+ },
+ {
+  "id": "clara_trio__scan",
+  "piece": "clara_trio",
+  "variant": "scan",
+  "input": "scan.jpg",
+  "degraded": true,
+  "degradation": {
+   "paper_bgr": [
+    0.79,
+    0.869,
+    0.95
+   ],
+   "rotation_deg": -1.902,
+   "shadow_depth": 0.3,
+   "blur_sigma_px300": 1.151,
+   "scale": 0.648,
+   "jpeg_quality": 64,
+   "seed": 1002,
+   "out_size": [
+    1910,
+    2396
+   ],
+   "strength": 1.0
+  },
+  "kind": "ensemble: violin + cello over piano (4 staves)",
+  "title": "Clara Schumann Piano Trio Op.17, mm.9-15",
+  "source": "music21 corpus: schumann_clara/opus17 mm.9-15",
+  "licence": "music21 bundled corpus (music21 is BSD-3; corpus/license.txt: encodings distributed with the encoders' permission, some restricted to non-commercial use). Composition is public domain. Clara Schumann (d.1896).",
+  "gt": "gt.musicxml",
+  "real_scan": false,
+  "input_sha": "3449b1f75db983d5",
+  "gt_sha": "3f883ab494880c8e"
+ },
+ {
+  "id": "clara_trio__scanheavy",
+  "piece": "clara_trio",
+  "variant": "scanheavy",
+  "input": "scanheavy.jpg",
+  "degraded": true,
+  "degradation": {
+   "paper_bgr": [
+    0.831,
+    0.917,
+    0.943
+   ],
+   "rotation_deg": -2.299,
+   "shadow_depth": 0.42,
+   "blur_sigma_px300": 1.561,
+   "scale": 0.606,
+   "jpeg_quality": 66,
+   "seed": 2002,
+   "out_size": [
+    1784,
+    2238
+   ],
+   "strength": 1.4
+  },
+  "kind": "ensemble: violin + cello over piano (4 staves)",
+  "title": "Clara Schumann Piano Trio Op.17, mm.9-15",
+  "source": "music21 corpus: schumann_clara/opus17 mm.9-15",
+  "licence": "music21 bundled corpus (music21 is BSD-3; corpus/license.txt: encodings distributed with the encoders' permission, some restricted to non-commercial use). Composition is public domain. Clara Schumann (d.1896).",
+  "gt": "gt.musicxml",
+  "real_scan": false,
+  "input_sha": "7a89ffeadeca93df",
+  "gt_sha": "3f883ab494880c8e"
+ },
+ {
+  "id": "lindenbaum__clean",
+  "piece": "lindenbaum",
+  "variant": "clean",
+  "input": "clean.pdf",
+  "degraded": false,
+  "degradation": null,
+  "kind": "voice + piano, triplet tuplets",
+  "title": "Schubert Der Lindenbaum, mm.3-10",
+  "source": "music21 corpus: schubert/Lindenbaum.xml mm.3-10",
+  "licence": "music21 bundled corpus (music21 is BSD-3; corpus/license.txt: encodings distributed with the encoders' permission, some restricted to non-commercial use). Composition is public domain. Schubert (d.1828).",
+  "gt": "gt.musicxml",
+  "real_scan": false,
+  "input_sha": "50e4ef25e3bb9efe",
+  "gt_sha": "a39b9fc211ab1f26"
+ },
+ {
+  "id": "lindenbaum__scan",
+  "piece": "lindenbaum",
+  "variant": "scan",
+  "input": "scan.jpg",
+  "degraded": true,
+  "degradation": {
+   "paper_bgr": [
+    0.775,
+    0.861,
+    0.93
+   ],
+   "rotation_deg": 0.488,
+   "shadow_depth": 0.3,
+   "blur_sigma_px300": 1.582,
+   "scale": 0.642,
+   "jpeg_quality": 61,
+   "seed": 1003,
+   "out_size": [
+    1892,
+    2374
+   ],
+   "strength": 1.0
+  },
+  "kind": "voice + piano, triplet tuplets",
+  "title": "Schubert Der Lindenbaum, mm.3-10",
+  "source": "music21 corpus: schubert/Lindenbaum.xml mm.3-10",
+  "licence": "music21 bundled corpus (music21 is BSD-3; corpus/license.txt: encodings distributed with the encoders' permission, some restricted to non-commercial use). Composition is public domain. Schubert (d.1828).",
+  "gt": "gt.musicxml",
+  "real_scan": false,
+  "input_sha": "c06db94b089d4aaa",
+  "gt_sha": "a39b9fc211ab1f26"
+ },
+ {
+  "id": "maple_leaf__clean",
+  "piece": "maple_leaf",
+  "variant": "clean",
+  "input": "clean.pdf",
+  "degraded": false,
+  "degradation": null,
+  "kind": "piano, key change (4->5 flats at m.51) + many accidentals",
+  "title": "Joplin Maple Leaf Rag, mm.47-56",
+  "source": "music21 corpus: joplin/maple_leaf_rag.mxl mm.47-56",
+  "licence": "music21 bundled corpus (music21 is BSD-3; corpus/license.txt: encodings distributed with the encoders' permission, some restricted to non-commercial use). Composition is public domain. Joplin (d.1917, pub. 1899).",
+  "gt": "gt.musicxml",
+  "real_scan": false,
+  "input_sha": "b511d70f6d1b9dde",
+  "gt_sha": "1b812be22491093e"
+ },
+ {
+  "id": "maple_leaf__scan",
+  "piece": "maple_leaf",
+  "variant": "scan",
+  "input": "scan.jpg",
+  "degraded": true,
+  "degradation": {
+   "paper_bgr": [
+    0.76,
+    0.85,
+    0.901
+   ],
+   "rotation_deg": 0.302,
+   "shadow_depth": 0.3,
+   "blur_sigma_px300": 1.452,
+   "scale": 0.615,
+   "jpeg_quality": 57,
+   "seed": 1004,
+   "out_size": [
+    1812,
+    2274
+   ],
+   "strength": 1.0
+  },
+  "kind": "piano, key change (4->5 flats at m.51) + many accidentals",
+  "title": "Joplin Maple Leaf Rag, mm.47-56",
+  "source": "music21 corpus: joplin/maple_leaf_rag.mxl mm.47-56",
+  "licence": "music21 bundled corpus (music21 is BSD-3; corpus/license.txt: encodings distributed with the encoders' permission, some restricted to non-commercial use). Composition is public domain. Joplin (d.1917, pub. 1899).",
+  "gt": "gt.musicxml",
+  "real_scan": false,
+  "input_sha": "e3e49026dca02fde",
+  "gt_sha": "1b812be22491093e"
+ },
+ {
+  "id": "maple_leaf__scanheavy",
+  "piece": "maple_leaf",
+  "variant": "scanheavy",
+  "input": "scanheavy.jpg",
+  "degraded": true,
+  "degradation": {
+   "paper_bgr": [
+    0.811,
+    0.863,
+    0.963
+   ],
+   "rotation_deg": 0.334,
+   "shadow_depth": 0.42,
+   "blur_sigma_px300": 1.988,
+   "scale": 0.541,
+   "jpeg_quality": 62,
+   "seed": 2004,
+   "out_size": [
+    1592,
+    1997
+   ],
+   "strength": 1.4
+  },
+  "kind": "piano, key change (4->5 flats at m.51) + many accidentals",
+  "title": "Joplin Maple Leaf Rag, mm.47-56",
+  "source": "music21 corpus: joplin/maple_leaf_rag.mxl mm.47-56",
+  "licence": "music21 bundled corpus (music21 is BSD-3; corpus/license.txt: encodings distributed with the encoders' permission, some restricted to non-commercial use). Composition is public domain. Joplin (d.1917, pub. 1899).",
+  "gt": "gt.musicxml",
+  "real_scan": false,
+  "input_sha": "f814ecb17aae9ec0",
+  "gt_sha": "1b812be22491093e"
+ },
+ {
+  "id": "schoenberg19__clean",
+  "piece": "schoenberg19",
+  "variant": "clean",
+  "input": "clean.pdf",
+  "degraded": false,
+  "degradation": null,
+  "kind": "piano, atonal: dense accidentals",
+  "title": "Schoenberg Op.19 No.2 (complete)",
+  "source": "music21 corpus: schoenberg/opus19/movement2.mxl (complete)",
+  "licence": "music21 bundled corpus (music21 is BSD-3; corpus/license.txt: encodings distributed with the encoders' permission, some restricted to non-commercial use). Composition is public domain. Schoenberg Op.19 (1911): public domain in the US; author d.1951 so public domain in 70-years-pma countries since 2022.",
+  "gt": "gt.musicxml",
+  "real_scan": false,
+  "input_sha": "19d0e2725f1ecd92",
+  "gt_sha": "d2b0fdb64eb377cc"
+ },
+ {
+  "id": "schoenberg19__scan",
+  "piece": "schoenberg19",
+  "variant": "scan",
+  "input": "scan.jpg",
+  "degraded": true,
+  "degradation": {
+   "paper_bgr": [
+    0.767,
+    0.914,
+    0.913
+   ],
+   "rotation_deg": -0.016,
+   "shadow_depth": 0.3,
+   "blur_sigma_px300": 1.308,
+   "scale": 0.553,
+   "jpeg_quality": 56,
+   "seed": 1005,
+   "out_size": [
+    1628,
+    2043
+   ],
+   "strength": 1.0
+  },
+  "kind": "piano, atonal: dense accidentals",
+  "title": "Schoenberg Op.19 No.2 (complete)",
+  "source": "music21 corpus: schoenberg/opus19/movement2.mxl (complete)",
+  "licence": "music21 bundled corpus (music21 is BSD-3; corpus/license.txt: encodings distributed with the encoders' permission, some restricted to non-commercial use). Composition is public domain. Schoenberg Op.19 (1911): public domain in the US; author d.1951 so public domain in 70-years-pma countries since 2022.",
+  "gt": "gt.musicxml",
+  "real_scan": false,
+  "input_sha": "f8fb3ab2787296cf",
+  "gt_sha": "d2b0fdb64eb377cc"
+ },
+ {
+  "id": "smp_mister-gallagher-and-mister-shean-p1__photo",
+  "piece": "smp_mister-gallagher-and-mister-shean-p1",
+  "variant": "realphoto",
+  "input": "photo.jpg",
+  "degraded": true,
+  "degradation": null,
+  "kind": "REAL phone photo, voice + piano (3 staves)",
+  "title": "Mister Gallagher and Mister Shean (1922) p.1",
+  "source": "liebharc/sheet-music-photos (github.com/liebharc/sheet-music-photos) scans/own-mister-gallagher-and-mister-shean-p1: photos/01.jpg + verified page.musicxml",
+  "licence": "photo and transcription CC0-1.0 per repo metadata (CC0-1.0); printed edition 1922; repo code MIT",
+  "gt": "gt.musicxml",
+  "real_scan": true,
+  "input_sha": "58222a9759c655d9",
+  "gt_sha": "1a0c45615d2252a7"
+ },
+ {
+  "id": "smp_taint-so-honey-taint-so-p1__photo",
+  "piece": "smp_taint-so-honey-taint-so-p1",
+  "variant": "realphoto",
+  "input": "photo.jpg",
+  "degraded": true,
+  "degradation": null,
+  "kind": "REAL phone photo, voice + piano (3 staves)",
+  "title": "'Taint So, Honey, 'Taint So (1928) p.1",
+  "source": "liebharc/sheet-music-photos (github.com/liebharc/sheet-music-photos) scans/own-taint-so-honey-taint-so-p1: photos/01.jpg + verified page.musicxml",
+  "licence": "photo and transcription CC0-1.0 per repo metadata (CC0-1.0); printed edition 1928; repo code MIT",
+  "gt": "gt.musicxml",
+  "real_scan": true,
+  "input_sha": "251be52c507f3f62",
+  "gt_sha": "b7d1e69e56fb817c"
+ },
+ {
+  "id": "smp_taint-so-honey-taint-so-p3__photo",
+  "piece": "smp_taint-so-honey-taint-so-p3",
+  "variant": "realphoto",
+  "input": "photo.jpg",
+  "degraded": true,
+  "degradation": null,
+  "kind": "REAL phone photo, voice + piano (3 staves)",
+  "title": "'Taint So, Honey, 'Taint So (1928) p.3",
+  "source": "liebharc/sheet-music-photos (github.com/liebharc/sheet-music-photos) scans/own-taint-so-honey-taint-so-p3: photos/01.jpg + verified page.musicxml",
+  "licence": "photo and transcription CC0-1.0 per repo metadata (CC0-1.0); printed edition 1928; repo code MIT",
+  "gt": "gt.musicxml",
+  "real_scan": true,
+  "input_sha": "a675837531e51f93",
+  "gt_sha": "5b0cc8cf8f2866d4"
+ },
+ {
+  "id": "realscan_p1__photo",
+  "piece": "realscan_p1",
+  "variant": "realphoto",
+  "input": "p1.jpg",
+  "degraded": true,
+  "degradation": null,
+  "kind": "real phone photo (2 staves, no ground truth)",
+  "title": "project test photo build/homr-test/raw/p1.jpg",
+  "source": "project file",
+  "licence": "project-owned test image",
+  "gt": null,
+  "real_scan": true,
+  "input_sha": "740613bdcb60a5b2",
+  "gt_sha": null
+ }
+]
